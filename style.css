@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --headerCollor: #001f5b;
+  --backGroundPage: #fff;
+  --text: #000000;
+  --champions: #d4af37;
+}
+
+body {
+  background-color: var(--backGroundPage);
+  color: var(--text);
+}
+
+.cabecalho {
+  background-color: var(--headerCollor);
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  margin: 10px;
+}
+
+.banner {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+main {
+  background-color: var(--headerCollor);
+}
+.conteudo {
+  padding: 15px;
+  gap: 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  font-size: 16px;
+  color: var(--champions);
+}
+
+h1 {
+  color: var(--champions);
+  padding: 10px;
+}
+
+.escudo {
+  width: 50px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.titulos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: var(--champions);
+  border-radius: 2px;
+}
+h2 {
+  font-size: 30px;
+  color: var(--headerCollor);
+}
+.trofeus {
+  background-color: var(--headerCollor);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 10px;
+}
+
+h3 {
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+
+.trofeu p {
+  font-weight: bold;
+  color: var(--champions);
+}
+
+.trofeuImg {
+  height: 150px;
+  width: 100%;
+  border-radius: 10px;
+}
+.hino{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10px;
+    color: var(--champions);
+    font-weight: bold;
+}
+
+.musica{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+button{
+    height: 20px;
+    width: 25px;
+    background: none;
+    color: white;
+    border: none;
+}
+
+audio{
+    margin-top: 30px;
+    display: none;
+}
+
+audio::-webkit-media-controls-play-button{
+    display: none;
+}
